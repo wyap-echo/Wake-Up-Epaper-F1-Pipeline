@@ -2,15 +2,15 @@
   "schema": "wake-epaper-f1-snapshot/2",
   "season": 2026,
   "source_url": "https://www.formula1.com/en/racing/2026",
-  "source_page_sha256": "a2fad1a167c3cecf5f57a6f1097a3f3d3fd3b8e8d988e32ee9f6db751cf7b66f",
+  "source_page_sha256": "220dd0ca2582659c1df39321232603350308a7228820b40114c1fafa0667e09f",
   "race_count": 23,
-  "podium_count": 21,
+  "podium_count": 22,
   "session_count": 115,
-  "completed_session_count": 108,
-  "result_entry_count": 2362,
+  "completed_session_count": 109,
+  "result_entry_count": 2384,
   "results_archive": {
     "url": "https://www.formula1.com/en/results/2026/races",
-    "page_sha256": "0066e70dfaabe6f68c9640d4a1253c0c96cb6be4fbfede984f7332374098b3bf",
+    "page_sha256": "9f14c8861aba2c3fcc2296e6de9f0422ab5a7c9e683fbfa97811197954a1d887",
     "columns": [
       "Grand Prix",
       "Date",
@@ -229,6 +229,16 @@
         "time": "1:27:39.624",
         "name": "Max Verstappen",
         "code": "VER"
+      },
+      {
+        "grand_prix": "Flag of Qatar Qatar",
+        "date": "29 Nov",
+        "driver": "Kimi Antonelli ANT",
+        "team": "Mercedes",
+        "laps": "57",
+        "time": "1:23:58.209",
+        "name": "Kimi Antonelli",
+        "code": "ANT"
       }
     ]
   },
@@ -29110,14 +29120,33 @@
           "start_epoch": 1795968000,
           "end_epoch": 1795975200,
           "state": "https://schema.org/EventScheduled",
-          "result_available": false,
+          "result_available": true,
           "result_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
-          "result_count": 0,
-          "result_complete": false
+          "result_count": 22,
+          "result_complete": true
         }
       ],
-      "podium": null,
-      "winner_time": "",
+      "podium": [
+        {
+          "position": 1,
+          "name": "Antonelli",
+          "code": "ANT",
+          "result": "1:23:58.209"
+        },
+        {
+          "position": 2,
+          "name": "Russell",
+          "code": "RUS",
+          "result": "+31.476"
+        },
+        {
+          "position": 3,
+          "name": "Piastri",
+          "code": "PIA",
+          "result": "+33.017"
+        }
+      ],
+      "winner_time": "1:23:58.209",
       "results": {
         "p1": {
           "name": "Practice 1",
@@ -30126,6 +30155,242 @@
               "q3": ""
             }
           ]
+        },
+        "r": {
+          "name": "Race",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
+          "page_sha256": "a0bbbcc9e3834038e6ece5cbf7f0c9bbf702f68ae2124a6ec50132e59422f88d",
+          "columns": [
+            "Pos.",
+            "No.",
+            "Driver",
+            "Team",
+            "Laps",
+            "Time / Retired",
+            "Pts."
+          ],
+          "entries": [
+            {
+              "position": 1,
+              "number": "12",
+              "name": "Kimi Antonelli",
+              "code": "ANT",
+              "team": "Mercedes",
+              "time": "1:23:58.209",
+              "laps": "57",
+              "points": "25"
+            },
+            {
+              "position": 2,
+              "number": "63",
+              "name": "George Russell",
+              "code": "RUS",
+              "team": "Mercedes",
+              "time": "+31.476s",
+              "laps": "57",
+              "points": "18"
+            },
+            {
+              "position": 3,
+              "number": "81",
+              "name": "Oscar Piastri",
+              "code": "PIA",
+              "team": "McLaren",
+              "time": "+33.017s",
+              "laps": "57",
+              "points": "15"
+            },
+            {
+              "position": 4,
+              "number": "3",
+              "name": "Max Verstappen",
+              "code": "VER",
+              "team": "Red Bull Racing",
+              "time": "+34.254s",
+              "laps": "57",
+              "points": "12"
+            },
+            {
+              "position": 5,
+              "number": "1",
+              "name": "Lando Norris",
+              "code": "NOR",
+              "team": "McLaren",
+              "time": "+39.131s",
+              "laps": "57",
+              "points": "10"
+            },
+            {
+              "position": 6,
+              "number": "44",
+              "name": "Lewis Hamilton",
+              "code": "HAM",
+              "team": "Ferrari",
+              "time": "+57.518s",
+              "laps": "57",
+              "points": "8"
+            },
+            {
+              "position": 7,
+              "number": "16",
+              "name": "Charles Leclerc",
+              "code": "LEC",
+              "team": "Ferrari",
+              "time": "+58.001s",
+              "laps": "57",
+              "points": "6"
+            },
+            {
+              "position": 8,
+              "number": "6",
+              "name": "Isack Hadjar",
+              "code": "HAD",
+              "team": "Red Bull Racing",
+              "time": "+59.323s",
+              "laps": "57",
+              "points": "4"
+            },
+            {
+              "position": 9,
+              "number": "30",
+              "name": "Liam Lawson",
+              "code": "LAW",
+              "team": "Racing Bulls",
+              "time": "+1 lap",
+              "laps": "56",
+              "points": "2"
+            },
+            {
+              "position": 10,
+              "number": "5",
+              "name": "Gabriel Bortoleto",
+              "code": "BOR",
+              "team": "Audi",
+              "time": "+1 lap",
+              "laps": "56",
+              "points": "1"
+            },
+            {
+              "position": 11,
+              "number": "87",
+              "name": "Oliver Bearman",
+              "code": "BEA",
+              "team": "Haas F1 Team",
+              "time": "+1 lap",
+              "laps": "56",
+              "points": "0"
+            },
+            {
+              "position": 12,
+              "number": "27",
+              "name": "Nico Hulkenberg",
+              "code": "HUL",
+              "team": "Audi",
+              "time": "+1 lap",
+              "laps": "56",
+              "points": "0"
+            },
+            {
+              "position": 13,
+              "number": "43",
+              "name": "Franco Colapinto",
+              "code": "COL",
+              "team": "Alpine",
+              "time": "+1 lap",
+              "laps": "56",
+              "points": "0"
+            },
+            {
+              "position": 14,
+              "number": "10",
+              "name": "Pierre Gasly",
+              "code": "GAS",
+              "team": "Alpine",
+              "time": "+1 lap",
+              "laps": "56",
+              "points": "0"
+            },
+            {
+              "position": 15,
+              "number": "55",
+              "name": "Carlos Sainz",
+              "code": "SAI",
+              "team": "Williams",
+              "time": "+1 lap",
+              "laps": "56",
+              "points": "0"
+            },
+            {
+              "position": 16,
+              "number": "51",
+              "name": "Rafael Camara",
+              "code": "CAM",
+              "team": "Haas F1 Team",
+              "time": "+1 lap",
+              "laps": "56",
+              "points": "0"
+            },
+            {
+              "position": 17,
+              "number": "23",
+              "name": "Alexander Albon",
+              "code": "ALB",
+              "team": "Williams",
+              "time": "+2 laps",
+              "laps": "55",
+              "points": "0"
+            },
+            {
+              "position": 18,
+              "number": "11",
+              "name": "Sergio Perez",
+              "code": "PER",
+              "team": "Cadillac",
+              "time": "+2 laps",
+              "laps": "55",
+              "points": "0"
+            },
+            {
+              "position": 19,
+              "number": "77",
+              "name": "Valtteri Bottas",
+              "code": "BOT",
+              "team": "Cadillac",
+              "time": "+3 laps",
+              "laps": "54",
+              "points": "0"
+            },
+            {
+              "position": "NC",
+              "number": "14",
+              "name": "Fernando Alonso",
+              "code": "ALO",
+              "team": "Aston Martin",
+              "time": "DNF",
+              "laps": "34",
+              "points": "0"
+            },
+            {
+              "position": "NC",
+              "number": "18",
+              "name": "Lance Stroll",
+              "code": "STR",
+              "team": "Aston Martin",
+              "time": "DNF",
+              "laps": "25",
+              "points": "0"
+            },
+            {
+              "position": "NC",
+              "number": "41",
+              "name": "Arvid Lindblad",
+              "code": "LIN",
+              "team": "Racing Bulls",
+              "time": "DNF",
+              "laps": "12",
+              "points": "0"
+            }
+          ]
         }
       },
       "source_url": "https://www.formula1.com/en/racing/2026/qatar"
@@ -30237,5 +30502,5 @@
       "source_url": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
     }
   ],
-  "published_at": "2026-11-28T22:51:16Z"
+  "published_at": "2026-11-29T21:50:42Z"
 }
