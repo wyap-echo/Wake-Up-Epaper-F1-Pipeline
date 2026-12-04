@@ -4,15 +4,15 @@
     "role": "current",
     "year": 2026,
     "file": "f1-2026.f1p",
-    "size": 26405,
-    "sha256": "edde2961955178b03be004b67f1afa6fc2234b02936c30240bf3a577712be5f9",
+    "size": 26754,
+    "sha256": "a17de8cb9ed376c85a5cb81cee0f28a014292fe56f22d7f5c9f355550af45c06",
     "records": 23,
     "has_podium": true,
     "has_full_results": true,
     "pack_version": 3,
-    "result_entry_count": 2384,
-    "results_bytes": 17955,
-    "generated_utc": 1795989042
+    "result_entry_count": 2428,
+    "results_bytes": 18304,
+    "generated_utc": 1796396572
   },
   "next": {
     "role": "next",
@@ -28,5 +28,5 @@
     "results_bytes": 0,
     "generated_utc": 1793694324
   },
-  "published_at": "2026-11-29T21:50:42Z"
+  "published_at": "2026-12-04T15:02:52Z"
 }
