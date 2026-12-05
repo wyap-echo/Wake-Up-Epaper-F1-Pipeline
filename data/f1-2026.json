@@ -2,15 +2,15 @@
   "schema": "wake-epaper-f1-snapshot/2",
   "season": 2026,
   "source_url": "https://www.formula1.com/en/racing/2026",
-  "source_page_sha256": "c96e84d4a62c44f70039a076e2c7835ba3c4760ca4525fe7fc78451ead2eaecc",
+  "source_page_sha256": "7fc1b92dabcedf0b2741de75be81c10b6094ac4a7b0f562a02082e0337430f8e",
   "race_count": 23,
   "podium_count": 22,
   "session_count": 115,
-  "completed_session_count": 111,
-  "result_entry_count": 2428,
+  "completed_session_count": 112,
+  "result_entry_count": 2450,
   "results_archive": {
     "url": "https://www.formula1.com/en/results/2026/races",
-    "page_sha256": "e5164447c36bf8e8b6f8fa7b9d46a1ef8201ddb6e99744d89c972cc16e19e055",
+    "page_sha256": "1d83208d5e50ebda623df8f1581eff3d735eecc444be879bbd6d5d8621f15c5f",
     "columns": [
       "Grand Prix",
       "Date",
@@ -30460,10 +30460,10 @@
           "start_epoch": 1796466600,
           "end_epoch": 1796470200,
           "state": "https://schema.org/EventScheduled",
-          "result_available": false,
+          "result_available": true,
           "result_url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/3",
-          "result_count": 0,
-          "result_complete": false
+          "result_count": 22,
+          "result_complete": true
         },
         {
           "code": "q",
@@ -30968,10 +30968,245 @@
               "points": ""
             }
           ]
+        },
+        "p3": {
+          "name": "Practice 3",
+          "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/3",
+          "page_sha256": "9b2e8dcb37f3da21b808ac20bb515bdacd34800904bf9d553bb3c57dcacdd9f4",
+          "columns": [
+            "Pos.",
+            "No.",
+            "Driver",
+            "Team",
+            "Time / Gap",
+            "Laps"
+          ],
+          "entries": [
+            {
+              "position": 1,
+              "number": "1",
+              "name": "Lando Norris",
+              "code": "NOR",
+              "team": "McLaren",
+              "time": "1:24.902",
+              "laps": "17",
+              "points": ""
+            },
+            {
+              "position": 2,
+              "number": "63",
+              "name": "George Russell",
+              "code": "RUS",
+              "team": "Mercedes",
+              "time": "+0.160s",
+              "laps": "16",
+              "points": ""
+            },
+            {
+              "position": 3,
+              "number": "81",
+              "name": "Oscar Piastri",
+              "code": "PIA",
+              "team": "McLaren",
+              "time": "+0.202s",
+              "laps": "16",
+              "points": ""
+            },
+            {
+              "position": 4,
+              "number": "3",
+              "name": "Max Verstappen",
+              "code": "VER",
+              "team": "Red Bull Racing",
+              "time": "+0.253s",
+              "laps": "14",
+              "points": ""
+            },
+            {
+              "position": 5,
+              "number": "12",
+              "name": "Kimi Antonelli",
+              "code": "ANT",
+              "team": "Mercedes",
+              "time": "+0.394s",
+              "laps": "17",
+              "points": ""
+            },
+            {
+              "position": 6,
+              "number": "6",
+              "name": "Isack Hadjar",
+              "code": "HAD",
+              "team": "Red Bull Racing",
+              "time": "+0.442s",
+              "laps": "14",
+              "points": ""
+            },
+            {
+              "position": 7,
+              "number": "44",
+              "name": "Lewis Hamilton",
+              "code": "HAM",
+              "team": "Ferrari",
+              "time": "+0.463s",
+              "laps": "19",
+              "points": ""
+            },
+            {
+              "position": 8,
+              "number": "16",
+              "name": "Charles Leclerc",
+              "code": "LEC",
+              "team": "Ferrari",
+              "time": "+0.570s",
+              "laps": "22",
+              "points": ""
+            },
+            {
+              "position": 9,
+              "number": "41",
+              "name": "Arvid Lindblad",
+              "code": "LIN",
+              "team": "Racing Bulls",
+              "time": "+0.729s",
+              "laps": "14",
+              "points": ""
+            },
+            {
+              "position": 10,
+              "number": "5",
+              "name": "Gabriel Bortoleto",
+              "code": "BOR",
+              "team": "Audi",
+              "time": "+0.844s",
+              "laps": "18",
+              "points": ""
+            },
+            {
+              "position": 11,
+              "number": "30",
+              "name": "Liam Lawson",
+              "code": "LAW",
+              "team": "Racing Bulls",
+              "time": "+1.065s",
+              "laps": "22",
+              "points": ""
+            },
+            {
+              "position": 12,
+              "number": "27",
+              "name": "Nico Hulkenberg",
+              "code": "HUL",
+              "team": "Audi",
+              "time": "+1.070s",
+              "laps": "20",
+              "points": ""
+            },
+            {
+              "position": 13,
+              "number": "43",
+              "name": "Franco Colapinto",
+              "code": "COL",
+              "team": "Alpine",
+              "time": "+1.492s",
+              "laps": "20",
+              "points": ""
+            },
+            {
+              "position": 14,
+              "number": "87",
+              "name": "Oliver Bearman",
+              "code": "BEA",
+              "team": "Haas F1 Team",
+              "time": "+1.560s",
+              "laps": "18",
+              "points": ""
+            },
+            {
+              "position": 15,
+              "number": "23",
+              "name": "Alexander Albon",
+              "code": "ALB",
+              "team": "Williams",
+              "time": "+1.817s",
+              "laps": "22",
+              "points": ""
+            },
+            {
+              "position": 16,
+              "number": "55",
+              "name": "Carlos Sainz",
+              "code": "SAI",
+              "team": "Williams",
+              "time": "+1.959s",
+              "laps": "19",
+              "points": ""
+            },
+            {
+              "position": 17,
+              "number": "51",
+              "name": "Rafael Camara",
+              "code": "CAM",
+              "team": "Haas F1 Team",
+              "time": "+2.005s",
+              "laps": "18",
+              "points": ""
+            },
+            {
+              "position": 18,
+              "number": "10",
+              "name": "Pierre Gasly",
+              "code": "GAS",
+              "team": "Alpine",
+              "time": "+2.008s",
+              "laps": "20",
+              "points": ""
+            },
+            {
+              "position": 19,
+              "number": "14",
+              "name": "Fernando Alonso",
+              "code": "ALO",
+              "team": "Aston Martin",
+              "time": "+2.182s",
+              "laps": "16",
+              "points": ""
+            },
+            {
+              "position": 20,
+              "number": "18",
+              "name": "Lance Stroll",
+              "code": "STR",
+              "team": "Aston Martin",
+              "time": "+2.457s",
+              "laps": "20",
+              "points": ""
+            },
+            {
+              "position": 21,
+              "number": "77",
+              "name": "Valtteri Bottas",
+              "code": "BOT",
+              "team": "Cadillac",
+              "time": "+2.559s",
+              "laps": "16",
+              "points": ""
+            },
+            {
+              "position": 22,
+              "number": "11",
+              "name": "Sergio Perez",
+              "code": "PER",
+              "team": "Cadillac",
+              "time": "+2.622s",
+              "laps": "18",
+              "points": ""
+            }
+          ]
         }
       },
       "source_url": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
     }
   ],
-  "published_at": "2026-12-04T15:02:52Z"
+  "published_at": "2026-12-05T14:29:47Z"
 }
